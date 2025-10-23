@@ -1,0 +1,34 @@
+# Ignore Python cache and compiled files
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Ignore virtual environments
+venv/
+.env/
+env/
+.venv/
+
+# Ignore results folder
+results/
+*.csv
+
+# Ignore environment and dependency lock files
+*.env
+*.log
+*.lock
+*.egg-info/
+Pipfile
+Pipfile.lock
+poetry.lock
+
+# Ignore Jupyter notebooks (if not using them)
+*.ipynb
+
+# Ignore macOS & VS Code metadata (optional)
+.DS_Store
+.vscode/
+
+# Keep config.yaml (do not ignore)
+# If you want to ignore sensitive versions of config, rename to config.local.yaml and ignore it
+# config.local.yaml
